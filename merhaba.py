@@ -1,1 +1,1 @@
-print("Hello World")
+print("Merhaba Git - İkinci versiyon")

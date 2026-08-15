@@ -1,1 +1,1 @@
-print("Merhaba Git - İkinci versiyon")
+print("Bu yeni özellik branchinden geliyor")
